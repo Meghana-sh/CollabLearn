@@ -117,18 +117,16 @@ Study/
    ```bash
    npm run dev
    ```
-   Server will run on http://localhost:5000
 
 3. **Start Frontend** (in `client` directory, new terminal)
    ```bash
    npm start
    ```
-   Application will open at http://localhost:3000
 
 ## 📖 Usage Guide
 
 ### 1. Registration
-- Navigate to http://localhost:3000/register
+- Navigate to the register page
 - Fill in your details with a valid college email
 - Create a strong password
 
