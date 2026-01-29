@@ -1,6 +1,6 @@
-# 🎓 Find-a-Study-Buddy Platform
+# 🎓 CollabLearn
 
-A full-stack web application that helps students find compatible study partners for classes and projects.
+A modern full-stack web application that helps students find compatible study partners for classes and projects.
 
 ## 📋 Features
 
@@ -9,14 +9,15 @@ A full-stack web application that helps students find compatible study partners 
 - **Class Management**: Browse, join, and create classes
 - **Smart Search**: Find students enrolled in the same classes
 - **Connection System**: Send and manage connection requests with other students
-- **Real-Time Chat**: WebSocket-powered instant messaging with study buddies
-- **Responsive Design**: Beautiful Material-UI interface that works on all devices
+- **Real-Time Chat**: WebSocket-powered instant messaging
+- **Modern UI/UX**: Beautiful Tailwind CSS interface with glassmorphism and animations
 
 ## 🛠️ Tech Stack
 
 ### Frontend
 - **React.js** - UI library
-- **Material-UI (MUI)** - Component library
+- **Tailwind CSS** - Utility-first CSS framework
+- **Framer Motion** - Animation library
 - **React Router** - Navigation
 - **Axios** - HTTP client
 - **Socket.io Client** - Real-time communication
@@ -83,7 +84,7 @@ Study/
    - Update the `.env` file with your configuration:
      ```
      PORT=5000
-     MONGODB_URI=mongodb://localhost:27017/study-buddy
+     MONGODB_URI=mongodb://localhost:27017/collablearn
      JWT_SECRET=your_secret_key_here
      CLIENT_URL=http://localhost:3000
      ```
@@ -141,7 +142,7 @@ Study/
 - Search for existing classes or create new ones
 - Add classes you're enrolled in
 
-### 4. Find Study Buddies
+### 4. Find Study Partners
 - Use the Search page to find students
 - Filter by name, major, or year
 - View students in your classes
@@ -254,23 +255,6 @@ Contributions are welcome! Please follow these steps:
 ## 🐛 Known Issues
 
 - Socket.io reconnection on network issues needs improvement
-- Large file attachments not yet supported in chat
-- Email verification not implemented yet
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
-## 👤 Author
-
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-
-## 🙏 Acknowledgments
-
-- Material-UI for the beautiful components
-- Socket.io for real-time functionality
-- MongoDB for the flexible database
 
 ---
 
